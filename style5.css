@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Pai{
+    background-image: url(images/fundo5.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    color: white;
+    font-size: 52px;
+    font-family: "Poppins";
+}
+
+h2{
+    color: rgba(255, 255, 255, 0.671);
+    font-size: 40px;
+    font-family: "Poppins";
+}
+
+.voltar{
+    font-family: "Poppins";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    opacity: 0.8;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.301);
+    gap: 12px;
+    padding: 6px 20px 6px 20px;
+    position: fixed;
+    z-index: 99;
+    top: 20px;
+    left: 20px;
+}
+
+.voltar:hover{
+    opacity: 1;
+}
+
+button{
+    background-color: #0A1210;
+    border-radius: 40px;
+    padding: 15px 5px;
+    border: none;
+    cursor: pointer;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+a img{
+    height: 100px;
+    width: 100px;
+}
+
+.botoes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+}

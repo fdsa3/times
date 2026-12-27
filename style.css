@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Pai{
+    background-image: url(images/fundo1.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    color: white;
+    font-size: 52px;
+    font-family: "Poppins";
+}
+
+h2{
+    color: rgba(255, 255, 255, 0.671);
+    font-size: 40px;
+    font-family: "Poppins";
+}
+
+button{
+    background-color: #0A1210;
+    border-radius: 40px;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+a img{
+    height: 52px;
+    width: 80px;
+}
+
+.botoes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
